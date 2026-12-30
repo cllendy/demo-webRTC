@@ -10,6 +10,6 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "open-easyrtc": "^2.0.5"
+    "open-easyrtc": "^2.1.8"
   }
 }
